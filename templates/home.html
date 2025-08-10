@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>FileServer</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+	{% block style %}{% endblock %}
+</head>
+
+<body>
+	<header>
+		<nav>
+			<div class="title">
+				<span>💻</span>
+				<span>My-Server</span>
+			</div>
+			<ul>
+				<li><a href="/">Acceuil</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<div class="box-container">
+			<div class="box-1">
+				Ce Pc <span class="icone">💻</span>
+			</div>
+
+			<div class="box-2">
+				Mobile <span class="icone">📱</span>
+			</div>
+		</div>
+		{% block content %}{% endblock %}
+	</main>
+
+	<footer>
+		<p>&COPY;My-Server - By Pongui Nathan</p>
+	</footer>
+</body>
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% block script %}{% endblock %}
+
+</html>

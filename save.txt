@@ -1,0 +1,48 @@
+<style>
+.alert {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 30rem;
+    background-color: #fff;
+    padding: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 8px;
+}
+
+.box-button {
+    display: flex;
+    justify-content: space-evenly;
+}
+.box-button button {
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+    width: 6rem;
+    border:2px outset grey;
+}
+.cancel {
+    background-color: #26055a9d;
+}
+.clear {
+    background-color: rgba(255, 0, 0, 0.767);
+}
+</style>
+
+<html>
+<div class="alert">
+    <p>Cette action supprimera tous les fichiers se trouvant dans le dossier courant assurer vous de les avoir deplacer
+        dans un autres dossier.</p>
+
+    <p>cette action est irreversible</p>
+    <div class="box-button">
+        <button class="cancel">Annuler</button>
+        <button class="clear">Vider</button>
+    </div>
+</div>
+</html>

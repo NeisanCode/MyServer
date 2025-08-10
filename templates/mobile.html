@@ -1,0 +1,32 @@
+{% extends 'home.html' %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/mobile.css') }}">
+{% endblock %}
+
+{% block content %}
+<ul class="explore">
+    {% if parent %}
+    <li><a class="back" href="explore?path={{ parent }}"><span>⬅️</span></a></li>
+    {% endif %}
+
+    {% for folder in folders %}
+    <li>
+        <a class="folder" href="/explore?path={{ folder }}">
+            <div></div>
+            <span>{{ folder.name }}</span>
+        </a>
+    </li>
+    {% endfor %} 
+
+    {% for file in files %}
+    <li>
+        <a class="file" href="/explore?path={{ file }}">
+            <div></div>
+            <span>{{ file.name }}</span>
+        </a>
+    </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

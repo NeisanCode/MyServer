@@ -1,0 +1,38 @@
+{% extends "home.html" %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/office.css') }}">
+{% endblock %}
+
+{% block content %}
+<form method="post" enctype="multipart/form-data" class="form-container">
+    <div class="container">
+        <input type="file" id="file" name="file">
+        <label for="file" class="custom-file" name="custom-file">
+            Choisir un fichier 🗂️
+        </label>
+        <p id="text"></p>
+        <input type="submit" value="Envoyer ⬇️">
+    </div>
+</form>
+<div class="file-container">
+    <button title="vider le repertoire" class="del"></button>
+    <ul class="list-files"></ul>
+</div>
+
+<div class="alert">
+    <p>
+        Tous les fichiers envoyés non sauvegardés seront supprimés
+        <br>
+        cette action est irreversible
+    </p>
+    <div class="box-button">
+        <button class="cancel">Annuler</button>
+        <button class="clear">Vider</button>
+    </div>
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{ url_for('static', filename='js/office.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,160 @@
+.box-container {
+    display: none;
+}
+
+a {
+    color: rgb(0, 102, 255);
+    font-weight: bold;
+}
+#text {
+    position: absolute;
+    top: 5px;
+    left: 10px;
+    font-family: "Roboto";
+    font-size: 13px;
+    color: rgb(85, 84, 84);
+    font-weight: bold;
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-container .container {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 50rem;
+    height: 150px;
+    border-radius: 5px;
+    background-color: whitesmoke;
+    position: relative;
+}
+label {
+    display: inline-block;
+    font-size: 0.9rem;
+    background-color: #26055a;
+    color: white;
+    padding: 10px 10px;
+    border: 2px solid rgba(95, 146, 255, 0.836);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="file"] {
+    display: none;
+}
+input[type="submit"] {
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(0, 102, 255);
+    border: 2px solid rgba(127, 167, 255, 0.877);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.file-container {
+    height: 55%;
+    padding: 5px;
+    background-color: white;
+    position: relative;
+}
+.file-container::before {
+    content: "Fichiers envoyées🗂️";
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: rgb(85, 84, 84);
+}
+.file-container button {
+    position: absolute;
+    padding: 15px;
+    right: 0;
+    translate: -50% -50%;
+    border: none;
+    background: url(/static/images/trash-can.svg) no-repeat center/15px;
+    background-color: red;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.file-container ul {
+    overflow-y: auto;
+    background-color: #94abf7;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 92%;
+    border-radius: 5px;
+}
+.file-container ul li {
+    font-size: 0.9rem;
+    padding: 10px 10px;
+    font-family: "Roboto", "serif";
+    background-color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.alert {
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    translate: -50% 10%;
+    width: 30rem;
+    background-color: #fff;
+    padding: 20px 10px;
+    font-size: 0.9rem;
+    display: none;
+    flex-direction: column;
+    gap: 25px;
+    border-radius: 8px;
+    box-shadow:  2px 3px 4px 2px #80808069;
+}
+.alert p{
+    text-align: center;
+}
+.box-button {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-button button {
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+    width: 5rem;
+    border: 0;
+    border-radius: 8px;    border: 2px solid rgb(41, 39, 39);
+}
+
+.cancel {
+    background-color: #100129cb;
+}
+
+.clear {
+    background-color: rgba(255, 0, 43, 0.815);
+}
+
+footer {
+    text-align: end;
+    font-size: small;
+    padding: 10px;
+}
+
+@media screen and (max-width: 800px) {
+    .form-container .container {
+        width: 95vw;
+    }
+}
+@media screen and (max-width: 500px) {
+    .container {
+        width: 330px;
+    }
+}
